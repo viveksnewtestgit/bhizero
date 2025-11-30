@@ -128,11 +128,11 @@ export default function Home() {
                   VIEW MENU
                 </Button>
               </Link>
-              <Button variant="outline" size="lg" className="bg-transparent border-2 border-white text-white hover:bg-white hover:text-black font-black text-lg px-10 h-14 rounded-full transition-all w-full sm:w-auto" asChild>
-                <a href="https://maps.app.goo.gl/61oVW3TDouptnYjg7" target="_blank" rel="noreferrer">
-                  LOCATE US
-                </a>
-              </Button>
+              <Link href="/about">
+                <Button variant="outline" size="lg" className="bg-transparent border-2 border-white text-white hover:bg-white hover:text-black font-black text-lg px-10 h-14 rounded-full transition-all w-full sm:w-auto">
+                  ABOUT US
+                </Button>
+              </Link>
             </div>
           </motion.div>
         </div>
